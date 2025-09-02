@@ -1,0 +1,90 @@
+<style>
+  
+  .navbar {
+    width: 100%;
+    padding: 15px 30px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+  }
+
+  
+  .navbar h3 {
+    color: #fff;
+    margin: 0;
+    font-weight: bold;
+    letter-spacing: 2px;
+  }
+
+  
+  .navbar-nav .nav-link {
+    color: #fff !important;
+    background: #2575fc;
+    margin: 0 5px;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-size: 1.05em;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+
+
+  .navbar-nav .nav-link:hover {
+    background: #36b404;
+    color: #fff !important;
+    transform: scale(1.05);
+  }
+
+ 
+  .navbar-nav .active {
+    background: #36b404 !important;
+    color: #fff !important;
+  }
+
+  
+  .navbar-nav {
+    display: inline-flex;
+  }
+
+  @media (max-width: 768px) {
+    .navbar-nav {
+      flex-direction: column;
+      align-items: center;
+    }
+ 
+
+  .container-fluid {
+    padding: 0;
+    margin: 0;
+  }
+</style>
+
+<nav class="navbar navbar-expand-lg navbar-dark shadow-sm">
+  <h3>PORTFOLIO</h3>
+
+  
+
+  <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+    <ul class="navbar-nav ml-auto">
+      
+        <a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">
+           Home
+        </a>
+      
+      
+        <a class="nav-link" routerLink="/about" routerLinkActive="active">
+          About
+        </a>
+      
+      
+        <a class="nav-link" routerLink="/contact" routerLinkActive="active">
+           Contact
+        </a>
+      
+    </ul>
+  </div>
+</nav>
+
+<div class="container-fluid p-4">
+  <router-outlet></router-outlet>
+</div>
